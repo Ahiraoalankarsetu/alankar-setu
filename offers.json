@@ -1,47 +1,70 @@
+
 {
- "updatedAt": "2026-12-30T07:18:51.756326+00:00",
- "offers": [
-  {
-   "shopName": "PC Jeweller",
-   "headline": "11.8% off on product",
-   "sourceUrl": "https://www.pcjeweller.com/",
-   "checkedAt": "2026-12-30T07:18:51.756326+00:00"
-  },
-  {
-   "shopName": "PC Jeweller",
-   "headline": "10.1% off on product",
-   "sourceUrl": "https://www.pcjeweller.com/",
-   "checkedAt": "2026-12-30T07:18:51.756326+00:00"
-  },
-  {
-   "shopName": "PC Jeweller",
-   "headline": "7.7% off on product",
-   "sourceUrl": "https://www.pcjeweller.com/",
-   "checkedAt": "2026-12-30T07:18:51.756326+00:00"
-  },
-  {
-   "shopName": "P N Gadgil Jewellers",
-   "headline": "Flat 25% off on making charge",
-   "sourceUrl": "https://www.pngjewellers.com/",
-   "checkedAt": "2026-12-30T07:18:51.756326+00:00"
-  },
-  {
-   "shopName": "P N Gadgil Jewellers",
-   "headline": "Flat 10% off on making charge",
-   "sourceUrl": "https://www.pngjewellers.com/",
-   "checkedAt": "2026-12-30T07:18:51.756326+00:00"
-  },
-  {
-   "shopName": "P N Gadgil Jewellers",
-   "headline": "Flat 20% off on making charge",
-   "sourceUrl": "https://www.pngjewellers.com/",
-   "checkedAt": "2026-12-30T07:18:51.756326+00:00"
-  },
-  {
-   "shopName": "Reliance Jewels",
-   "headline": "Making charges that offer more value",
-   "sourceUrl": "https://www.reliancejewels.com/",
-   "checkedAt": "2026-12-30T07:18:51.756326+00:00"
-  }
- ]
+  "updatedAt": "2026-12-30T07:18:51.756326+00:00",
+  "offers": [
+    {
+      "shopName": "PC Jeweller",
+      "headline": "11.8% off on product",
+      "sourceUrl": "https://www.pcjeweller.com/",
+      "checkedAt": "2026-12-30T07:18:51.756326+00:00"
+    },
+    {
+      "shopName": "PC Jeweller",
+      "headline": "10.1% off on product",
+      "sourceUrl": "https://www.pcjeweller.com/",
+      "checkedAt": "2026-12-30T07:18:51.756326+00:00"
+    },
+    {
+      "shopName": "PC Jeweller",
+      "headline": "7.7% off on product",
+      "sourceUrl": "https://www.pcjeweller.com/",
+      "checkedAt": "2026-12-30T07:18:51.756326+00:00"
+    },
+    {
+      "shopName": "P N Gadgil Jewellers",
+      "headline": "Flat 25% off on making charge",
+      "sourceUrl": "https://www.pngjewellers.com/",
+      "checkedAt": "2026-12-30T07:18:51.756326+00:00"
+    },
+    {
+      "shopName": "P N Gadgil Jewellers",
+      "headline": "Flat 10% off on making charge",
+      "sourceUrl": "https://www.pngjewellers.com/",
+      "checkedAt": "2026-12-30T07:18:51.756326+00:00"
+    },
+    {
+      "shopName": "P N Gadgil Jewellers",
+      "headline": "Flat 20% off on making charge",
+      "sourceUrl": "https://www.pngjewellers.com/",
+      "checkedAt": "2026-12-30T07:18:51.756326+00:00"
+    },
+    {
+      "shopName": "Malabar Gold & Diamonds",
+      "headline": "Up to 30% discount on making charges",
+      "sourceUrl": "https://www.malabargoldanddiamonds.com/in/pan-india/en/malabar-promise/transparency-in-every-detail.html",
+      "checkedAt": "2026-12-30T06:30:00+00:00",
+      "manual": true
+    },
+    {
+      "shopName": "Joyalukkas",
+      "headline": "Flat 30% off on making charges",
+      "sourceUrl": "https://www.joyalukkas.in/our-promotions",
+      "checkedAt": "2026-12-30T06:30:00+00:00",
+      "manual": true
+    },
+    {
+      "shopName": "Tanishq",
+      "headline": "Shubh Vivaah offer on making charges; discount depends on bill value and jewellery type",
+      "sourceUrl": "https://www.tanishq.co.in/offers-terms-and-conditions.html",
+      "checkedAt": "2026-12-30T06:30:00+00:00",
+      "manual": true
+    },
+    {
+      "shopName": "Bhima Jewellery",
+      "headline": "Golden Key purchase plan (members only): no making charges on 22KT jewellery",
+      "sourceUrl": "https://www.bhimagold.com/bhima-my-choice",
+      "checkedAt": "2026-12-30T06:30:00+00:00",
+      "manual": true
+    }
+  ]
 }
