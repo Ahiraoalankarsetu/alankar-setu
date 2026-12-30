@@ -35,7 +35,7 @@ PER_BRAND = 3
 OFFER = re.compile(
     r"(\d{1,2}\s?%\s*(off|discount)"
     r"|(off|discount)\b.{0,40}\bmaking"
-    r"|making\s+charges?\b.{0,40}\b(off|free|waived|discount)"
+    r"|making\s+charges?\b.{0,40}\b(off|free|waived|discount\w*)\b"
     r"|\bflat\b.{0,30}\boff\b"
     r"|free\s+(gold|silver)\s+coin)",
     re.I,
