@@ -1,0 +1,42 @@
+yaml
+name: Collect offers
+
+on:
+  schedule:
+    # Times are UTC: 09:00 and 18:00 India time
+    - cron: "30 3,12 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: offers
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: pip install playwright
+      - run: playwright install --with-deps chromium
+      - run: python sync_offers.py
+      - name: Save offers.json
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add offers.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Update offers"
+          git pull --rebase
+          git push
+      - name: Rebuild the website
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/${{ github.repository }}/pages/builds"
