@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T04:30:07.637338+00:00",
+ "updatedAt": "2027-01-01T13:32:07.983866+00:00",
  "offers": [
   {
    "shopName": "Malabar Gold & Diamonds",
@@ -33,37 +33,25 @@
    "shopName": "PC Jeweller",
    "headline": "11.8% off on product",
    "sourceUrl": "https://www.pcjeweller.com/",
-   "checkedAt": "2027-01-01T04:30:07.637338+00:00"
+   "checkedAt": "2027-01-01T13:32:07.983866+00:00"
   },
   {
    "shopName": "PC Jeweller",
    "headline": "10.1% off on product",
    "sourceUrl": "https://www.pcjeweller.com/",
-   "checkedAt": "2027-01-01T04:30:07.637338+00:00"
+   "checkedAt": "2027-01-01T13:32:07.983866+00:00"
   },
   {
    "shopName": "PC Jeweller",
    "headline": "7.7% off on product",
    "sourceUrl": "https://www.pcjeweller.com/",
-   "checkedAt": "2027-01-01T04:30:07.637338+00:00"
+   "checkedAt": "2027-01-01T13:32:07.983866+00:00"
   },
   {
    "shopName": "P N Gadgil Jewellers",
-   "headline": "Flat 20% off on making charge",
-   "sourceUrl": "https://www.pngjewellers.com/",
-   "checkedAt": "2027-01-01T04:30:07.637338+00:00"
-  },
-  {
-   "shopName": "P N Gadgil Jewellers",
-   "headline": "Flat 10% off on making charge",
-   "sourceUrl": "https://www.pngjewellers.com/",
-   "checkedAt": "2027-01-01T04:30:07.637338+00:00"
-  },
-  {
-   "shopName": "P N Gadgil Jewellers",
-   "headline": "Flat 25% off on making charge",
-   "sourceUrl": "https://www.pngjewellers.com/",
-   "checkedAt": "2027-01-01T04:30:07.637338+00:00"
+   "headline": "The offer provides upto 20% off on 9KT Gold & Diamond Jewellery Making Charges",
+   "sourceUrl": "https://www.pngjewellers.com/pages/offer-t-c",
+   "checkedAt": "2027-01-01T13:32:07.983866+00:00"
   }
  ]
 }
