@@ -1,57 +1,29 @@
 {
- "updatedAt": "2027-01-02T04:19:50.489491+00:00",
+ "updatedAt": "2027-01-02T13:22:37.587802+00:00",
  "offers": [
-  {
-   "shopName": "Malabar Gold & Diamonds",
-   "headline": "Up to 30% discount on making charges",
-   "sourceUrl": "https://www.malabargoldanddiamonds.com/in/pan-india/en/malabar-promise/transparency-in-every-detail.html",
-   "checkedAt": "2026-12-30T06:30:00+00:00",
-   "manual": true
-  },
-  {
-   "shopName": "Tanishq",
-   "headline": "Shubh Vivaah offer on making charges; discount depends on bill value and jewellery type",
-   "sourceUrl": "https://www.tanishq.co.in/offers-terms-and-conditions.html",
-   "checkedAt": "2026-12-30T06:30:00+00:00",
-   "manual": true
-  },
-  {
-   "shopName": "Joyalukkas",
-   "headline": "Flat 30% off on making charges",
-   "sourceUrl": "https://www.joyalukkas.in/our-promotions",
-   "checkedAt": "2026-12-30T06:30:00+00:00",
-   "manual": true
-  },
-  {
-   "shopName": "Bhima Jewellery",
-   "headline": "Golden Key purchase plan (members only): no making charges on 22KT jewellery",
-   "sourceUrl": "https://www.bhimagold.com/bhima-my-choice",
-   "checkedAt": "2026-12-30T06:30:00+00:00",
-   "manual": true
-  },
   {
    "shopName": "PC Jeweller",
    "headline": "11.8% off on product",
    "sourceUrl": "https://www.pcjeweller.com/",
-   "checkedAt": "2027-01-02T04:19:50.489491+00:00"
+   "checkedAt": "2027-01-02T13:22:37.587802+00:00"
   },
   {
    "shopName": "PC Jeweller",
    "headline": "10.1% off on product",
    "sourceUrl": "https://www.pcjeweller.com/",
-   "checkedAt": "2027-01-02T04:19:50.489491+00:00"
+   "checkedAt": "2027-01-02T13:22:37.587802+00:00"
   },
   {
    "shopName": "PC Jeweller",
    "headline": "7.7% off on product",
    "sourceUrl": "https://www.pcjeweller.com/",
-   "checkedAt": "2027-01-02T04:19:50.489491+00:00"
+   "checkedAt": "2027-01-02T13:22:37.587802+00:00"
   },
   {
    "shopName": "P N Gadgil Jewellers",
    "headline": "The offer provides upto 20% off on 9KT Gold & Diamond Jewellery Making Charges",
    "sourceUrl": "https://www.pngjewellers.com/pages/offer-t-c",
-   "checkedAt": "2027-01-02T04:19:50.489491+00:00"
+   "checkedAt": "2027-01-02T13:22:37.587802+00:00"
   }
  ]
 }
